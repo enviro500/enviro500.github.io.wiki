@@ -1,1 +1,1 @@
-**Changelog**:
+This page is not in use. All official info are in README.
